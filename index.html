@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="top-buttons">
+            <button>Log In</button>
+            <button>Register</button>
+        </div>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="userId">User Id</label>
+                <input type="text" id="userId" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Enter Password</label>
+                <input type="password" id="password" required>
+            </div>
+            <label class="remember">
+                <input type="checkbox"> Remember Password
+            </label>
+            <button type="submit" class="login-btn">Log In</button>
+        </form>
+    </div>
+
+    <script src="script.js"> </script>
+</body>
+</html>
